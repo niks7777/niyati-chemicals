@@ -1,0 +1,112 @@
+Design a modern, professional, and trustworthy chemical manufacturer and supplier website focused on B2B customers.
+
+The website should represent a reliable chemical company supplying Pharma Grade, Textile Grade, Food Grade, and Industrial Grade chemicals.
+
+Homepage Requirements
+
+Clean hero section with industrial chemical visuals, laboratory environments, and manufacturing plants
+
+Strong headline highlighting quality, compliance, and bulk supply capability
+
+Clear call-to-action buttons: View Products, Request a Quote, Contact Us
+
+Product Categories Section
+
+Create clearly separated product categories:
+
+Pharma Grade Chemicals
+
+Textile Grade Chemicals
+
+Food Grade Chemicals
+
+Industrial Grade Chemicals
+
+Product Listing (Display Below Categories)
+
+Include structured product listings with clean cards or tables for:
+
+Calcium Chloride Dihydrate IP / BP / USP
+
+Magnesium Chloride Crystal
+
+Trisodium Phosphate Anhydrous IP / BP / USP
+
+Textile Binder
+
+Finishing Binders / Auxiliaries
+
+Printing Binders / Auxiliaries
+
+Acid Slurry LABSA 90%
+
+Turkey Red Oil 50% & 70%
+
+Calcium Chloride Powder
+
+Trisodium Phosphate Powder
+
+Zinc Sulphate Monohydrate / Heptahydrate
+
+Sodium Acetate Trihydrate
+
+Calcium Acetate Anhydrous
+
+Potassium Acetate Crystalline
+
+Caustic Soda Flakes
+
+Caustic Soda Lye
+
+Hydrogen Peroxide 50%
+
+Each product card should allow:
+
+Grade specification (IP / BP / USP / Industrial)
+
+Packaging details
+
+Applications
+
+Safety & compliance notes
+
+Trust & Compliance Section
+
+Certifications (ISO, GMP, pharma standards)
+
+Quality control & testing visuals
+
+Safe packaging & logistics highlights
+
+Industries We Serve
+
+Pharmaceutical Manufacturing
+
+Textile & Dyeing Industry
+
+Food Processing Industry
+
+Industrial & Chemical Processing
+
+Design Style
+
+Professional, industrial, and minimal
+
+White, blue, and grey color palette
+
+Clean typography suitable for corporate buyers
+
+Responsive layout for desktop and mobile
+
+Footer
+
+Contact information
+
+Inquiry form for bulk orders
+
+“Request MSDS / COA” link
+
+Quick links to product categories
+
+Overall tone: trustworthy, compliant, scalable, and export-ready
+Target audience: Pharma companies, textile manufacturers, food processors, distributors, and industrial buyers
