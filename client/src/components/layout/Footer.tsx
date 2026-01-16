@@ -1,4 +1,5 @@
 import { FlaskConical, MapPin, Phone, Mail, Facebook, Linkedin, Twitter } from "lucide-react";
+import { Link } from "wouter";
 
 export default function Footer() {
   return (
@@ -6,14 +7,14 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
           <div className="col-span-1 md:col-span-1">
-            <div className="flex items-center gap-2 mb-6">
+            <Link href="/" className="flex items-center gap-2 mb-6">
               <div className="w-8 h-8 brand-gradient rounded flex items-center justify-center text-white">
                 <FlaskConical className="w-5 h-5" />
               </div>
               <span className="font-display font-bold text-xl text-white">
                 ChemCorp
               </span>
-            </div>
+            </Link>
             <p className="text-sm leading-relaxed mb-6 text-slate-400">
               Trusted global supplier of premium grade chemicals for pharmaceutical, textile, food, and industrial applications. ISO 9001:2015 Certified.
             </p>
@@ -27,21 +28,21 @@ export default function Footer() {
           <div>
             <h3 className="text-white font-display font-semibold mb-6">Products</h3>
             <ul className="space-y-3 text-sm">
-              <li><a href="#" className="hover:text-brand-orange transition-colors">Pharma Grade</a></li>
-              <li><a href="#" className="hover:text-brand-orange transition-colors">Textile Auxiliaries</a></li>
-              <li><a href="#" className="hover:text-brand-orange transition-colors">Food Additives</a></li>
-              <li><a href="#" className="hover:text-brand-orange transition-colors">Industrial Solvents</a></li>
-              <li><a href="#" className="hover:text-brand-orange transition-colors">Water Treatment</a></li>
+              <li><Link href="/products" className="hover:text-brand-orange transition-colors">Pharma Grade</Link></li>
+              <li><Link href="/products" className="hover:text-brand-orange transition-colors">Textile Auxiliaries</Link></li>
+              <li><Link href="/products" className="hover:text-brand-orange transition-colors">Food Additives</Link></li>
+              <li><Link href="/products" className="hover:text-brand-orange transition-colors">Industrial Solvents</Link></li>
+              <li><Link href="/products" className="hover:text-brand-orange transition-colors">Water Treatment</Link></li>
             </ul>
           </div>
 
           <div>
             <h3 className="text-white font-display font-semibold mb-6">Quick Links</h3>
             <ul className="space-y-3 text-sm">
-              <li><a href="#" className="hover:text-brand-orange transition-colors">About Us</a></li>
-              <li><a href="#" className="hover:text-brand-orange transition-colors">Quality Control</a></li>
-              <li><a href="#" className="hover:text-brand-orange transition-colors">Certifications</a></li>
-              <li><a href="#" className="hover:text-brand-orange transition-colors">Request MSDS / COA</a></li>
+              <li><Link href="/industries" className="hover:text-brand-orange transition-colors">Industries</Link></li>
+              <li><Link href="/quality" className="hover:text-brand-orange transition-colors">Quality Control</Link></li>
+              <li><Link href="/quality" className="hover:text-brand-orange transition-colors">Certifications</Link></li>
+              <li><Link href="/contact" className="hover:text-brand-orange transition-colors">Request MSDS / COA</Link></li>
               <li><a href="#" className="hover:text-brand-orange transition-colors">Privacy Policy</a></li>
             </ul>
           </div>
