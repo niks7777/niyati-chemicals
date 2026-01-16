@@ -48,38 +48,38 @@ export default function InquiryForm() {
   }
 
   return (
-    <section id="contact" className="py-24 bg-white relative">
+    <section id="contact" className="py-24 bg-background relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           
           <div>
-            <h2 className="text-3xl md:text-4xl font-display font-bold text-slate-900 mb-6">
+            <h2 className="text-3xl md:text-4xl font-display font-bold text-foreground mb-6">
               Request a Quote or Sample
             </h2>
-            <p className="text-slate-600 mb-8 text-lg">
+            <p className="text-muted-foreground mb-8 text-lg">
               Looking for a specific grade or bulk pricing? Fill out the form, and our sales team will get back to you within 24 hours.
             </p>
             
-            <div className="bg-slate-50 p-8 rounded-2xl border border-slate-100">
-              <h3 className="font-bold text-slate-900 mb-4">Why Partner With Us?</h3>
-              <ul className="space-y-3 text-slate-600">
+            <div className="bg-secondary/30 p-8 rounded-2xl border border-border">
+              <h3 className="font-bold text-foreground mb-4">Why Partner With Us?</h3>
+              <ul className="space-y-3 text-muted-foreground">
                 <li className="flex items-center gap-3">
-                  <span className="w-2 h-2 rounded-full bg-green-500" /> Transparent Pricing
+                  <span className="w-2 h-2 rounded-full bg-brand-orange" /> Transparent Pricing
                 </li>
                 <li className="flex items-center gap-3">
-                  <span className="w-2 h-2 rounded-full bg-green-500" /> COA & MSDS with every shipment
+                  <span className="w-2 h-2 rounded-full bg-brand-orange" /> COA & MSDS with every shipment
                 </li>
                 <li className="flex items-center gap-3">
-                  <span className="w-2 h-2 rounded-full bg-green-500" /> On-time Delivery Guarantee
+                  <span className="w-2 h-2 rounded-full bg-brand-orange" /> On-time Delivery Guarantee
                 </li>
                 <li className="flex items-center gap-3">
-                  <span className="w-2 h-2 rounded-full bg-green-500" /> Dedicated Technical Support
+                  <span className="w-2 h-2 rounded-full bg-brand-orange" /> Dedicated Technical Support
                 </li>
               </ul>
             </div>
           </div>
 
-          <div className="bg-white rounded-2xl shadow-xl shadow-slate-200/50 p-8 border border-slate-100 relative overflow-hidden">
+          <div className="bg-white rounded-2xl shadow-xl shadow-primary/10 p-8 border border-border relative overflow-hidden">
              {/* Subtle BG texture for the form card */}
              <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: `url(${contactBg})`, backgroundSize: 'cover' }}></div>
 
@@ -186,7 +186,7 @@ export default function InquiryForm() {
                   )}
                 />
 
-                <Button type="submit" className="w-full bg-primary hover:bg-blue-700 text-lg py-6">
+                <Button type="submit" className="w-full brand-gradient hover:opacity-90 text-white text-lg py-6 shadow-lg shadow-brand-orange/20">
                   Submit Inquiry
                 </Button>
               </form>

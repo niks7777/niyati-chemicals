@@ -12,7 +12,8 @@ export default function Hero() {
           alt="Modern Chemical Laboratory" 
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-slate-900/90 via-slate-900/70 to-slate-900/30" />
+        {/* Darker overlay to make the gradient text pop */}
+        <div className="absolute inset-0 bg-gradient-to-r from-slate-950/95 via-slate-900/80 to-slate-900/40" />
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-20">
@@ -22,13 +23,13 @@ export default function Hero() {
           transition={{ duration: 0.8, ease: "easeOut" }}
           className="max-w-3xl"
         >
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/20 border border-blue-400/30 text-blue-100 text-sm font-medium mb-6 backdrop-blur-sm">
-            <span className="w-2 h-2 rounded-full bg-blue-400 animate-pulse" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-white text-sm font-medium mb-6 backdrop-blur-sm">
+            <span className="w-2 h-2 rounded-full bg-brand-orange animate-pulse" />
             ISO 9001:2015 Certified Manufacturer
           </div>
           
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-display font-bold text-white leading-tight mb-6">
-            Precision Chemicals for <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Global Industry</span>
+            Precision Chemicals for <span className="brand-gradient-text">Global Industry</span>
           </h1>
           
           <p className="text-lg md:text-xl text-slate-300 mb-8 max-w-2xl leading-relaxed">
@@ -37,7 +38,7 @@ export default function Hero() {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4">
-            <Button size="lg" className="bg-primary hover:bg-blue-600 text-white text-lg px-8 h-14 shadow-xl shadow-blue-900/20">
+            <Button size="lg" className="brand-gradient hover:opacity-90 text-white text-lg px-8 h-14 border-0 shadow-xl shadow-primary/20 transition-all duration-300 transform hover:scale-[1.02]">
               View Products
             </Button>
             <Button size="lg" variant="outline" className="border-white/20 bg-white/5 backdrop-blur-sm text-white hover:bg-white/10 text-lg px-8 h-14">
@@ -48,7 +49,7 @@ export default function Hero() {
       </div>
 
       {/* Decorative Bottom Fade */}
-      <div className="absolute bottom-0 left-0 w-full h-24 bg-gradient-to-t from-white to-transparent z-10" />
+      <div className="absolute bottom-0 left-0 w-full h-24 bg-gradient-to-t from-background to-transparent z-10" />
     </div>
   );
 }

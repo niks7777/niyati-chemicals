@@ -18,7 +18,7 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-20 items-center">
           <div className="flex-shrink-0 flex items-center gap-2">
-            <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white">
+            <div className="w-10 h-10 brand-gradient rounded-lg flex items-center justify-center text-white shadow-lg shadow-primary/20">
               <FlaskConical className="w-6 h-6" />
             </div>
             <span className="font-display font-bold text-2xl tracking-tight text-slate-900">
@@ -36,7 +36,7 @@ export default function Navbar() {
                 {link.name}
               </a>
             ))}
-            <Button className="bg-primary hover:bg-blue-700 text-white shadow-lg shadow-blue-900/20">
+            <Button className="brand-gradient hover:opacity-90 text-white shadow-md shadow-primary/20 border-0">
               Request Quote
             </Button>
           </div>
@@ -67,7 +67,7 @@ export default function Navbar() {
               </a>
             ))}
             <div className="pt-4 px-3">
-              <Button className="w-full bg-primary hover:bg-blue-700">
+              <Button className="w-full brand-gradient hover:opacity-90">
                 Request Quote
               </Button>
             </div>

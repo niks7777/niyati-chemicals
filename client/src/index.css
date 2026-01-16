@@ -31,73 +31,80 @@
   --color-input: hsl(var(--input));
   --color-ring: hsl(var(--ring));
 
+  --color-brand-orange: hsl(var(--brand-orange));
+
   --font-sans: 'Inter', sans-serif;
   --font-display: 'Manrope', sans-serif;
 }
 
 :root {
-  /* Corporate Blue Theme - Trustworthy & Professional */
+  /* Brand Colors: #2e3192 (Blue) and #f15a29 (Orange) */
+  
   --background: 0 0% 100%;
-  --foreground: 215 25% 27%; /* Slate 800 */
+  --foreground: 238 52% 15%; /* Darker version of brand blue for text */
 
   --card: 0 0% 100%;
-  --card-foreground: 215 25% 27%;
+  --card-foreground: 238 52% 15%;
 
   --popover: 0 0% 100%;
-  --popover-foreground: 215 25% 27%;
+  --popover-foreground: 238 52% 15%;
 
-  --primary: 215 100% 35%; /* Royal Blue */
+  /* Primary Brand Blue: #2e3192 */
+  --primary: 238 52% 38%; 
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 210 20% 96%; /* Light Grey/Blue Tint */
-  --secondary-foreground: 215 100% 30%;
+  /* Brand Orange: #f15a29 */
+  --brand-orange: 15 89% 55%;
 
-  --muted: 210 20% 96%;
-  --muted-foreground: 215 20% 65%;
+  --secondary: 238 20% 96%; /* Light tint of brand blue */
+  --secondary-foreground: 238 52% 38%;
 
-  --accent: 190 90% 45%; /* Cyan for highlights */
+  --muted: 238 20% 96%;
+  --muted-foreground: 238 20% 50%;
+
+  --accent: 15 89% 55%; /* Using Orange as accent */
   --accent-foreground: 0 0% 100%;
 
   --destructive: 0 84% 60%;
   --destructive-foreground: 0 0% 100%;
 
-  --border: 214 32% 91%;
-  --input: 214 32% 91%;
-  --ring: 215 100% 35%;
+  --border: 238 20% 90%;
+  --input: 238 20% 90%;
+  --ring: 238 52% 38%;
 
-  --radius: 0.25rem; /* More squared for industrial feel */
+  --radius: 0.25rem;
 }
 
 .dark {
-  /* Keeping a light/clean theme preference for chemical industry, 
-     but defining dark mode just in case */
-  --background: 222 47% 11%;
+  --background: 238 40% 10%;
   --foreground: 210 40% 98%;
 
-  --card: 222 47% 11%;
+  --card: 238 40% 10%;
   --card-foreground: 210 40% 98%;
 
-  --popover: 222 47% 11%;
+  --popover: 238 40% 10%;
   --popover-foreground: 210 40% 98%;
 
-  --primary: 210 40% 98%;
-  --primary-foreground: 222 47% 11%;
+  --primary: 238 52% 60%; /* Lighter blue for dark mode */
+  --primary-foreground: 238 40% 10%;
 
-  --secondary: 217 32% 17%;
+  --brand-orange: 15 89% 60%;
+
+  --secondary: 238 30% 20%;
   --secondary-foreground: 210 40% 98%;
 
-  --muted: 217 32% 17%;
+  --muted: 238 30% 20%;
   --muted-foreground: 215 20% 65%;
 
-  --accent: 217 32% 17%;
+  --accent: 15 89% 55%;
   --accent-foreground: 210 40% 98%;
 
   --destructive: 0 62% 30%;
   --destructive-foreground: 210 40% 98%;
 
-  --border: 217 32% 17%;
-  --input: 217 32% 17%;
-  --ring: 212 26% 87%;
+  --border: 238 30% 20%;
+  --input: 238 30% 20%;
+  --ring: 238 52% 60%;
 }
 
 @layer base {
@@ -108,15 +115,14 @@
     @apply font-sans antialiased bg-background text-foreground;
   }
   h1, h2, h3, h4, h5, h6 {
-    @apply font-display tracking-tight text-slate-900;
+    @apply font-display tracking-tight text-foreground;
   }
 }
 
-/* Custom Utilities for Glassmorphism/Industrial Texture */
 @layer utilities {
   .bg-grid-pattern {
-    background-image: linear-gradient(to right, rgba(0,0,0,0.05) 1px, transparent 1px),
-                      linear-gradient(to bottom, rgba(0,0,0,0.05) 1px, transparent 1px);
+    background-image: linear-gradient(to right, rgba(46, 49, 146, 0.05) 1px, transparent 1px),
+                      linear-gradient(to bottom, rgba(46, 49, 146, 0.05) 1px, transparent 1px);
     background-size: 40px 40px;
   }
   
@@ -124,7 +130,16 @@
     @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-lg;
   }
 
-  .industrial-gradient {
-    background: linear-gradient(135deg, hsl(215 100% 35%), hsl(220 80% 25%));
+  /* The requested gradient effect */
+  .brand-gradient {
+    @apply bg-gradient-to-r from-primary to-brand-orange;
+  }
+  
+  .brand-gradient-text {
+    @apply bg-gradient-to-r from-primary to-brand-orange bg-clip-text text-transparent;
+  }
+  
+  .brand-gradient-hover {
+    @apply hover:from-primary hover:to-brand-orange transition-all duration-300;
   }
 }
